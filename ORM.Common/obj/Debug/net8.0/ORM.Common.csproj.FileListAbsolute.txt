@@ -1,0 +1,11 @@
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Common\bin\Debug\net8.0\ORM.Common.deps.json
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Common\bin\Debug\net8.0\ORM.Common.dll
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Common\bin\Debug\net8.0\ORM.Common.pdb
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Common\obj\Debug\net8.0\ORM.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Common\obj\Debug\net8.0\ORM.Common.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Common\obj\Debug\net8.0\ORM.Common.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Common\obj\Debug\net8.0\ORM.Common.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Common\obj\Debug\net8.0\ORM.Common.dll
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Common\obj\Debug\net8.0\refint\ORM.Common.dll
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Common\obj\Debug\net8.0\ORM.Common.pdb
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Common\obj\Debug\net8.0\ref\ORM.Common.dll

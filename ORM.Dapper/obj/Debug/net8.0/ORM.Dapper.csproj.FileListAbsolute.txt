@@ -1,0 +1,15 @@
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\bin\Debug\net8.0\ORM.Dapper.deps.json
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\bin\Debug\net8.0\ORM.Dapper.dll
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\bin\Debug\net8.0\ORM.Dapper.pdb
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\bin\Debug\net8.0\ORM.Common.dll
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\bin\Debug\net8.0\ORM.Common.pdb
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\obj\Debug\net8.0\ORM.Dapper.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\obj\Debug\net8.0\ORM.Dapper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\obj\Debug\net8.0\ORM.Dapper.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\obj\Debug\net8.0\ORM.Dapper.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\obj\Debug\net8.0\ORM.Dapper.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\obj\Debug\net8.0\ORM.Dapper.csproj.Up2Date
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\obj\Debug\net8.0\ORM.Dapper.dll
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\obj\Debug\net8.0\refint\ORM.Dapper.dll
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\obj\Debug\net8.0\ORM.Dapper.pdb
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.Dapper\obj\Debug\net8.0\ref\ORM.Dapper.dll

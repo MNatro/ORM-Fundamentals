@@ -1,0 +1,17 @@
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\bin\Debug\net8.0\ORM.EntityFramework.deps.json
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\bin\Debug\net8.0\ORM.EntityFramework.runtimeconfig.json
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\bin\Debug\net8.0\ORM.EntityFramework.dll
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\bin\Debug\net8.0\ORM.EntityFramework.pdb
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\bin\Debug\net8.0\ORM.Common.dll
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\bin\Debug\net8.0\ORM.Common.pdb
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\obj\Debug\net8.0\ORM.EntityFramework.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\obj\Debug\net8.0\ORM.EntityFramework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\obj\Debug\net8.0\ORM.EntityFramework.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\obj\Debug\net8.0\ORM.EntityFramework.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\obj\Debug\net8.0\ORM.EntityFramework.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\obj\Debug\net8.0\ORM.Enti.3AD7FA29.Up2Date
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\obj\Debug\net8.0\ORM.EntityFramework.dll
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\obj\Debug\net8.0\refint\ORM.EntityFramework.dll
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\obj\Debug\net8.0\ORM.EntityFramework.pdb
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\obj\Debug\net8.0\ORM.EntityFramework.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Desktop\ORM Fundamentals\ORM.EntityFramework\obj\Debug\net8.0\ref\ORM.EntityFramework.dll
